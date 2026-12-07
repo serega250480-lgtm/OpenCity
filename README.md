@@ -1,5 +1,9 @@
 # OpenCity - Public Event Management & News Portal
 
+**[Live demo](https://open-city-eight.vercel.app/)** · [Manual test checklist](./MANUAL_TEST_CHECKLIST.md)
+
+**Try it in a minute:** open Events, add a sample event with a location, then refresh to see it saved in your browser. You can also switch between Ukrainian, English, and German.
+
 ## Project Overview
 OpenCity is a local MVP web application for managing public events and city news in one dashboard.
 It is fully frontend-based: data is stored in browser `localStorage`, with no backend and no authentication.
@@ -63,7 +67,7 @@ Then open the local URL shown by Vite (usually `http://localhost:5173`).
 See [MANUAL_TEST_CHECKLIST.md](./MANUAL_TEST_CHECKLIST.md).
 
 ## Known Limitations
-- No backend/API integration.
+- No application backend or shared database. The weather widget uses the external OpenWeatherMap API.
 - No user authentication/authorization.
 - Weather widget depends on OpenWeatherMap API key and network availability.
 - Data is device/browser-specific due to `localStorage`.
